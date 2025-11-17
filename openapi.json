@@ -1,0 +1,47 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "StoreLike Shop API",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://storelike-worker-mcp.storelikebb.workers.dev" 
+    }
+  ],
+  "paths": {
+    "/api/products": {
+      "get": {
+        "operationId": "getProducts",
+        "summary": "Получить список всех продуктов",
+        "responses": {
+          "200": {
+            "description": "Список продуктов"
+          }
+        }
+      }
+    },
+    "/api/product": {
+      "get": {
+        "operationId": "getProductById",
+        "summary": "Получить продукт по id",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Продукт найден"
+          },
+          "404": {
+            "description": "Не найден"
+          }
+        }
+      }
+    }
+  }
+}

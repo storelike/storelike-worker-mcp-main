@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "storelike-worker-mcp",
+  "compatibility_date": "2025-06-17",
+  "main": "./workers/app.ts",
+  "vars": {
+    "VALUE_FROM_CLOUDFLARE": "Hello from Hono/CF"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "upload_source_maps": true
+}
